@@ -1,0 +1,405 @@
+export const DEFAULT_PORTFOLIO_DATA = {
+  meta: {
+    version: 1,
+    lastUpdated: 'December 2026',
+    availabilityBadge: 'Open to Robotics, IIoT & Automation Roles',
+    siteTitle: 'Karthik B — Robotics & Automation Engineer',
+  },
+  profile: {
+    name: 'KARTHIK B',
+    roleTitle: 'Software & Test Engineer – Robotics & Automation',
+    headline: 'Bridging physical robotics hardware, embedded firmware, and production cloud systems.',
+    summary:
+      'Software and Test Engineer with 3+ years of experience in a robotics and automation company, specializing in Python-based system development, PLC integration, ROS 2, Modbus communication, ESP32/IoT integration, and end-to-end production testing across 10+ live customer deployments.',
+    location: 'Bengaluru, India',
+    phone: '+91 9952749512',
+    email: 'karthik042412@gmail.com',
+    portfolioUrl: 'https://karthiktechie.vercel.app',
+    linkedinUrl: 'https://linkedin.com/in/karthik04',
+    githubUrl: 'https://github.com/karthik0497',
+    defaultResumePath: '/karthik_software_engineer.pdf',
+    defaultResumeName: 'karthik_software_engineer.pdf',
+    targetRoles: [
+      'Robotics Software Engineer',
+      'Automation Engineer',
+      'Industrial IoT (IIoT) Engineer',
+      'Embedded Software / Firmware Engineer',
+      'Machine Application / Software Developer',
+    ],
+    learningFocus: ['ROS 2', 'Python', 'C++', 'Gazebo', 'OpenCV', 'Linux'],
+  },
+  stats: [
+    { id: 'stat-1', label: 'Experience', value: '3+ Yrs', detail: 'Robotics & Automation' },
+    { id: 'stat-2', label: 'Live Deployments', value: '10+', detail: 'Customer Locations' },
+    { id: 'stat-3', label: 'Hardware Stack', value: 'ASRS · AGV', detail: 'Multi-Shuttle · PLC · ESP32' },
+    { id: 'stat-4', label: 'Full Pipeline', value: 'HW → Cloud', detail: 'Firmware to FastAPI & UI' },
+  ],
+  pipeline: [
+    {
+      id: 'pipe-1',
+      step: '01',
+      name: 'Robot Hardware',
+      short: 'ASRS · AGV · Conveyors',
+      details:
+        'Motors, actuators, sensors, industrial cameras, PLCs, and ESP32 controllers validated through continuous-loop, torque prediction, and stress testing.',
+      tags: ['ASRS', 'AGVs', 'ESP32', 'PLC', 'Sensors', 'Motors'],
+    },
+    {
+      id: 'pipe-2',
+      step: '02',
+      name: 'Robot Supervisor',
+      short: 'Algorithms & Comms',
+      details:
+        'Custom PyPLC library over Modbus (RS485), multi-shuttle collision-prevention control logic, serial/RS handshakes, and MQTT real-time device telemetry.',
+      tags: ['PyPLC', 'Modbus RS485', 'Multi-Shuttle', 'MQTT', 'WebREPL'],
+    },
+    {
+      id: 'pipe-3',
+      step: '03',
+      name: 'API & Backend',
+      short: 'FastAPI & Vision',
+      details:
+        'Async Python & FastAPI services driving robot control, REST APIs, real-time RTSP/ONVIF camera streams, YOLOv8 detection, and WireGuard secure relays.',
+      tags: ['Python', 'FastAPI', 'REST APIs', 'YOLOv8', 'OpenCV', 'WireGuard'],
+    },
+    {
+      id: 'pipe-4',
+      step: '04',
+      name: 'Database & Infra',
+      short: 'PostgreSQL · Docker',
+      details:
+        'PostgreSQL & SQLite (WAL) data storage, on-premise Linux deployments with Docker, SSH, tmux, systemd, Prometheus, and Grafana observability.',
+      tags: ['PostgreSQL', 'Linux', 'Docker', 'Prometheus', 'Grafana'],
+    },
+    {
+      id: 'pipe-5',
+      step: '05',
+      name: 'Operator Apps',
+      short: 'Dashboards & Tools',
+      details:
+        'Browser-native Web Serial & WebSocket consoles (ESP32 Console), operational monitoring dashboards, and offline-first PWA / Android tooling.',
+      tags: ['Web Serial', 'WebSockets', 'JavaScript', 'PWA', 'Tailwind'],
+    },
+  ],
+  experience: [
+    {
+      id: 'exp-leapmile',
+      company: 'Leapmile Robotics',
+      role: 'Software & Test Engineer – Robotics & Automation Systems',
+      period: 'August 2023 – Present',
+      location: 'Bengaluru, India',
+      highlight: 'Deployed across 10+ live customer locations · Multi-shuttle control & hardware-to-cloud testing',
+      groups: [
+        {
+          title: 'Multi-Shuttle Algorithm Development',
+          bullets: [
+            'Developed and implemented a multi-shuttle control algorithm for a large-scale customer deployment coordinating multiple shuttles in shared rack areas.',
+            'Implemented and validated collision-prevention logic, pick-and-place sequencing, and movement efficiency to improve throughput and reduce cycle time.',
+            'Completed functional, integration, and safety validation and deployed live in a customer production environment.',
+          ],
+        },
+        {
+          title: 'Robotics Testing & Hardware Validation',
+          bullets: [
+            'Lead functional, integration, communication, and performance testing across ASRS, conveyors, AGVs, PLCs, and ESP32 controllers.',
+            'Flash and validate ESP32 firmware over USB & WebREPL and verify ESP32 ↔ PLC serial/RS & Modbus (RS485) communication.',
+            'Execute motor stress testing, motor torque prediction, continuous-loop testing, sensor calibration, and new component qualification.',
+          ],
+        },
+        {
+          title: 'Software Development & System Integration',
+          bullets: [
+            'Build and maintain Python & FastAPI backend services, REST APIs, and custom PyPLC library over Modbus (RS485) for robot control and monitoring.',
+            'Implemented MQTT-based real-time device-to-backend communication and integrated Arduino, industrial cameras, and customer infrastructure.',
+            'Work across the full stack: Robot Hardware → Robot Supervisor → API/Backend → Database → Frontend Applications.',
+          ],
+        },
+        {
+          title: 'Production Deployment & AI-Assisted Engineering',
+          bullets: [
+            'Commissioned, tested, and supported robotics software across 10+ customer locations using Docker, Linux CLI, SSH, tmux, and industrial routers.',
+            'Troubleshoot live systems with logs, Prometheus, and Grafana alongside hardware, backend, and operations teams.',
+            'Leveraged multi-model AI workflows to accelerate rapid upgrades, debugging, test-case generation, and sensor/motor integration.',
+          ],
+        },
+      ],
+    },
+    {
+      id: 'exp-baskethunt',
+      company: 'BasketHunt Pvt Ltd',
+      role: 'Web Development Intern',
+      period: 'January 2023 – July 2023',
+      location: 'Remote / India',
+      highlight: 'Frontend development fundamentals under senior engineering mentorship',
+      groups: [
+        {
+          title: 'Key Responsibilities',
+          bullets: [
+            'Assisted in frontend development using HTML, CSS, and JavaScript under senior developer guidance.',
+          ],
+        },
+      ],
+    },
+    {
+      id: 'exp-blackbuck',
+      company: 'BlackBuck Logistics',
+      role: 'GPS Operations Partner',
+      period: '2021 – 2022',
+      location: 'India',
+      highlight: 'Real-time fleet GPS monitoring and operational coordination',
+      groups: [
+        {
+          title: 'Key Responsibilities',
+          bullets: [
+            'Supported GPS-based fleet monitoring, alert tracking, and operational coordination.',
+          ],
+        },
+      ],
+    },
+  ],
+  projects: [
+    {
+      id: 'proj-esp32',
+      title: 'ESP32 Console',
+      subtitle: 'Browser-Native MicroPython Workbench & Telemetry Studio',
+      category: 'Robotics / Embedded',
+      featured: true,
+      active: true,
+      status: 'Live Demo',
+      githubUrl: 'https://github.com/karthik0497/esp32_console',
+      liveUrl: 'https://esp32console.vercel.app/',
+      summary:
+        'All-in-one browser workbench for ESP32 boards that replaces fragmented CLI tools (esptool, ampy, webrepl_cli, serial monitors). Connect, edit code, flash files, monitor live logs, and recover from boot loops directly from Chrome/Edge with zero desktop install.',
+      highlights: [
+        'Verified against real ESP32 hardware over wireless WebREPL (192.168.1.11:8266) with live heartbeat streaming, CPU clock, core temp, RSSI, and flash diagnostics.',
+        'Supports CP210x, CH340, CH9102, FTDI, and native USB JTAG/Serial plus binary WEBREPL_PUT_FILE / WEBREPL_GET_FILE framing.',
+        '8/8 pytest integration tests passing (including loopback WebREPL handshake) and JS syntax verification.',
+      ],
+      metrics: ['8/8 pytest passed', 'Live HW Verified', 'Zero Install'],
+      tech: ['ESP32', 'MicroPython v1.24.1', 'Web Serial API', 'WebSockets', 'WebREPL', 'FastAPI', 'Vercel'],
+    },
+    {
+      id: 'proj-trackmoney',
+      title: 'Track-Money',
+      subtitle: 'Offline-First AI Finance Manager (PWA + Android)',
+      category: 'AI / Full-Stack',
+      featured: true,
+      active: true,
+      status: 'Live Demo',
+      githubUrl: 'https://github.com/karthik0497/track_money',
+      liveUrl: 'https://trackmoney-ai.vercel.app/',
+      summary:
+        'Privacy-focused, offline-first personal finance & expense app (installable PWA + Capacitor Android APK). Tracks net worth, bank transfers, and credit card billing/EMI cycles completely on-device with voice and natural-language AI logging.',
+      highlights: [
+        'Structured JSON output with Gemini 3.1 Flash Lite achieved ~0.9s–1.3s response times (down from >15s timeouts), paired with an offline NLU fallback.',
+        '13/14 backend functional test suites passing, headless Chrome mobile (390×844) E2E verified with 0 console/page errors.',
+        'Shipped Capacitor Android debug APK (4.8 MB) with Java MainActivity MediaStore backup bridge.',
+      ],
+      metrics: ['~0.9–1.3s AI Speed', '0 E2E Errors', '4.8 MB APK'],
+      tech: ['Vanilla ES6+', 'IndexedDB', 'Service Worker', 'Gemini API', 'Capacitor Android', 'Puppeteer', 'Vercel'],
+    },
+    {
+      id: 'proj-delta',
+      title: 'Delta Quantum Trading Engine',
+      subtitle: 'Autonomous 24/7 Perpetual Futures Engine',
+      category: 'Backend / Automation',
+      featured: true,
+      active: true,
+      status: 'Private Repo',
+      githubUrl: '',
+      liveUrl: '',
+      summary:
+        'Autonomous 24/7 trading, risk-management, and monitoring engine for Delta Exchange India perpetual futures (LONG & SHORT) running in ~337 MB total VM RAM on Oracle Cloud Ubuntu.',
+      highlights: [
+        'Dynamic Top-40 tight-spread (≤0.10%) watchlist scanning across 15m/1h/4h/1d with EMA20 pullback, HTF EMA stack, ADX ≥ 23, and RVOL ≥ 1.5x.',
+        'Atomic stop-loss replacement, isolated-margin reduce_only bracket orders (SL, TP1, TP2), orphan-order sweeps, and automated post-mortem telemetry.',
+        'Weighted Gemini AI + macro blackout guard (FOMC, CPI, NFP), FastAPI/Alpine.js control panel, and real-time Telegram bot alerts.',
+      ],
+      metrics: ['24/7 systemd', '~337 MB VM RAM', 'Top-40 Scanner'],
+      tech: ['Python 3.12', 'asyncio', 'FastAPI', 'SQLite WAL', 'APScheduler', 'WebSockets', 'Telegram API', 'Oracle Cloud'],
+    },
+    {
+      id: 'proj-camera',
+      title: 'Smart Camera Supervisor & AI Surveillance',
+      subtitle: 'Multi-RTSP YOLOv8 Detection & PTZ Control',
+      category: 'Computer Vision',
+      featured: false,
+      active: true,
+      status: 'Open Source',
+      githubUrl: 'https://github.com/karthik0497/IP_Camera_Supervisor_Module',
+      liveUrl: '',
+      summary:
+        'Python-based industrial AI surveillance system supporting multiple concurrent RTSP streams, real-time YOLOv8 human detection, and ONVIF-based PTZ camera control.',
+      highlights: [
+        'Handles multi-camera RTSP ingestion for real-time video analytics and alerting.',
+        'Integrates YOLOv8 inference with automated ONVIF PTZ camera steering.',
+      ],
+      metrics: ['Multi-RTSP', 'YOLOv8', 'ONVIF PTZ'],
+      tech: ['Python', 'OpenCV', 'YOLOv8', 'RTSP', 'ONVIF'],
+    },
+    {
+      id: 'proj-wireguard',
+      title: 'WireGuard Secure Relay Network',
+      subtitle: 'Private Zero-Exposure Backend Architecture',
+      category: 'Networking / Infra',
+      featured: false,
+      active: true,
+      status: 'Open Source',
+      githubUrl: 'https://github.com/karthik0497/wiregaurd_vpn',
+      liveUrl: '',
+      summary:
+        'Designed and deployed a WireGuard-based private relay network to secure on-premise robotics and backend servers while eliminating direct public internet exposure.',
+      highlights: [
+        'Hardened routing with IP forwarding, NAT, and UFW firewall policies for safe remote maintenance.',
+        'Eliminated exposed backend ports for production robotics environments.',
+      ],
+      metrics: ['Zero Public Ports', 'NAT + UFW', 'Private Relay'],
+      tech: ['WireGuard VPN', 'Linux', 'IP Forwarding', 'NAT', 'UFW Firewall'],
+    },
+    {
+      id: 'proj-ros2-legacy',
+      title: 'ROS 2 Publish–Subscribe Demo',
+      subtitle: 'Earlier Experiment · Python & C++ Nodes',
+      category: 'Legacy',
+      featured: false,
+      active: false,
+      status: 'Archived',
+      githubUrl: 'https://github.com/karthik0497/ros2_developments',
+      liveUrl: '',
+      summary: 'Built and tested ROS 2 Python and C++ publisher–subscriber nodes demonstrating inter-node communication.',
+      highlights: ['Foundational ROS 2 pub/sub architecture in Python & C++.'],
+      metrics: ['ROS 2', 'Python & C++'],
+      tech: ['ROS 2', 'Python', 'C++'],
+    },
+    {
+      id: 'proj-crypto-legacy',
+      title: 'Crypto PriceLoop Telegram Bot',
+      subtitle: 'Earlier Experiment · Async Price Alerts',
+      category: 'Legacy',
+      featured: false,
+      active: false,
+      status: 'Archived',
+      githubUrl: 'https://github.com/karthik0497/telegram_crypto_notification_bot',
+      liveUrl: '',
+      summary: 'Asynchronous Python Telegram bot for automated crypto price alerts and portfolio tracking.',
+      highlights: ['Event-driven Python polling with instant Telegram notifications.'],
+      metrics: ['Async Python', 'Telegram Bot'],
+      tech: ['Python', 'asyncio', 'Telegram Bot API'],
+    },
+  ],
+  testingMatrix: [
+    {
+      id: 'test-1',
+      domain: 'Hardware, Actuator & Motor',
+      accent: 'amber',
+      items: [
+        'Motor Stress Testing (continuous load & endurance runs)',
+        'Motor Torque Prediction under varying loads',
+        'Actuator & Sensor calibration & trigger threshold checks',
+        'New Component Validation prior to rollout',
+        'Continuous-Loop Testing for intermittent faults',
+      ],
+    },
+    {
+      id: 'test-2',
+      domain: 'Embedded & Controller',
+      accent: 'cyan',
+      items: [
+        'ESP32 Firmware Flashing & Verification (USB & WebREPL)',
+        'PLC & Controller Logic Testing',
+        'ESP32 ↔ PLC Serial / RS & Modbus (RS485) validation',
+      ],
+    },
+    {
+      id: 'test-3',
+      domain: 'Robotics Software & System',
+      accent: 'cyan',
+      items: [
+        'Functional Testing (ASRS, conveyors, AGVs)',
+        'End-to-End Integration (HW → Supervisor → FastAPI → PostgreSQL → UI)',
+        'Multi-Shuttle collision prevention & safety validation',
+        'Performance & Throughput cycle-time testing',
+      ],
+    },
+    {
+      id: 'test-4',
+      domain: 'Deployment & Reliability',
+      accent: 'amber',
+      items: [
+        'Commissioning & acceptance testing across 10+ customer sites',
+        'Production readiness verification',
+        'MQTT, RTSP/ONVIF, industrial routers & WireGuard VPN checks',
+        'Fault injection, RCA & fix validation (Prometheus, Grafana, logs)',
+      ],
+    },
+  ],
+  skills: [
+    {
+      id: 'sk-1',
+      category: 'Robotics & Algorithms',
+      items: ['ASRS', 'AGVs', 'Conveyors', 'Multi-Shuttle Algorithms', 'Collision Prevention', 'ROS 2', 'Robotics Testing', 'Warehouse Automation'],
+    },
+    {
+      id: 'sk-2',
+      category: 'Embedded & Control',
+      items: ['PLC Integration', 'Modbus (RS485)', 'PyPLC Library', 'ESP32', 'MicroPython v1.24.1', 'WebREPL', 'Arduino', 'Serial / RS', 'Motor Torque Testing'],
+    },
+    {
+      id: 'sk-3',
+      category: 'Backend & Data',
+      items: ['Python', 'FastAPI', 'REST APIs', 'Async Programming', 'MQTT', 'PostgreSQL', 'SQL', 'SQLite (WAL)', 'APScheduler'],
+    },
+    {
+      id: 'sk-4',
+      category: 'Computer Vision & AI',
+      items: ['OpenCV', 'YOLOv8', 'RTSP Streams', 'ONVIF Protocol', 'Gemini API (Structured JSON)', 'Offline NLU', 'AI-Assisted Engineering'],
+    },
+    {
+      id: 'sk-5',
+      category: 'Infra, Networking & Monitoring',
+      items: ['Linux', 'Docker', 'WireGuard VPN', 'NAT / UFW / IP Forwarding', 'SSH & tmux', 'systemd', 'Prometheus', 'Grafana', 'Oracle Cloud'],
+    },
+    {
+      id: 'sk-6',
+      category: 'Web, Mobile & QA',
+      items: ['JavaScript (ES6+)', 'Web Serial API', 'WebSockets', 'IndexedDB', 'PWA / Service Workers', 'Capacitor Android', 'pytest', 'node:test', 'Puppeteer', 'Tailwind CSS'],
+    },
+  ],
+  education: [
+    {
+      id: 'edu-1',
+      degree: 'Bachelor of Engineering – Automobile Engineering',
+      institution: 'Paavai College of Engineering, Anna University',
+      period: 'June 2016 – November 2020',
+      score: '70%',
+    },
+  ],
+  certifications: [
+    {
+      id: 'cert-1',
+      title: 'Postman API Fundamentals – Student Expert',
+      issuer: 'Postman',
+      detail: 'REST APIs, HTTP methods, request/response handling, authentication',
+    },
+    {
+      id: 'cert-2',
+      title: 'Python Web Development',
+      issuer: 'Live Wire Institute',
+      detail: 'Python, Django, HTML, CSS, JavaScript',
+    },
+  ],
+  languages: [
+    { name: 'Tamil', level: 'Native' },
+    { name: 'English', level: 'Professional' },
+    { name: 'Malayalam', level: 'Beginner' },
+  ],
+  futurePlan: {
+    roadmapNotes:
+      'Connected via local storage + IndexedDB for instant preview & editing today. Planned Phase 2: connect FastAPI + PostgreSQL/Supabase backend so /admin edits publish live for all visitors.',
+    items: [
+      { id: 'fp-1', title: 'Connect FastAPI / Supabase CMS Backend', status: 'Planned' },
+      { id: 'fp-2', title: 'Custom Domain + Analytics Dashboard in /admin', status: 'Planned' },
+      { id: 'fp-3', title: 'Add Interactive ROS 2 / Gazebo Demo Clips', status: 'In Progress' },
+    ],
+  },
+};

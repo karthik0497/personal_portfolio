@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #fff1f2;
+    color: #1c1917;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body,
+  #root {
+    min-height: 100%;
+    color: #1c1917;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(190, 18, 60, 0.35) transparent;
+  }
+}
+
+.gradient-tri-bg {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(244, 63, 94, 0.28) 0%, transparent 44%),
+    radial-gradient(circle at 86% 22%, rgba(250, 204, 21, 0.36) 0%, transparent 46%),
+    radial-gradient(circle at 52% 88%, rgba(220, 38, 38, 0.22) 0%, transparent 50%),
+    linear-gradient(135deg, #ffe4e6 0%, #fecdd3 38%, #fed7aa 70%, #fef08a 100%);
+}
+
+@keyframes menuItemIn {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.menu-item-stagger {
+  opacity: 0;
+  animation: menuItemIn 320ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-fade-in {
+  animation: pageFadeIn 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
